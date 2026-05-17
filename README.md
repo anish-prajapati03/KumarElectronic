@@ -1,16 +1,89 @@
-# React + Vite
+Kumar Electronics & Electricals – Service Ticket Management System
+Overview
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Kumar Electronics & Electricals is a responsive web application developed for managing customer service requests and electrical equipment support tickets. The system allows customers to raise service tickets for products like batteries, inverters, UPS systems, stabilizers, and solar equipment.
 
-Currently, two official plugins are available:
+The project is designed using React.js for the frontend and can be integrated with Django and PostgreSQL for backend and database functionality.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Features
+Responsive modern UI
+Home page with company information
+Raise Service Ticket form
+Customer details management
+Equipment issue reporting
+Priority selection system
+Mobile-friendly design
+React Router navigation
+Easy backend integration
+Offline local system support
+Technologies Used
+Frontend
+React.js
+Vite
+Tailwind CSS
+React Router DOM
+Lucide React Icons
+Backend (Planned/Integrated)
+Django
+Django REST Framework
+Database
+PostgreSQL
+Project Structure
+src/
+ ├── pages/
+ │    ├── Home.jsx
+ │    └── RiseTicket.jsx
+ │
+ ├── App.jsx
+ ├── main.jsx
+ └── index.css
+Installation & Setup
+Clone Repository
+git clone <repository-url>
+Install Dependencies
+npm install
+Install Required Packages
+npm install react-router-dom
+npm install lucide-react
+Run Project
+npm run dev
 
-## React Compiler
+Application runs on:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+http://localhost:5173
+Routing
+Route	Description
+/	Home Page
+/ticket	Raise Service Ticket Page
+Ticket Form Fields
+Customer Name
+Mobile Number
+Equipment Name
+Problem Issue
+Address
+Priority
+Service Date
+Additional Description
+Future Enhancements
+Django backend integration
+PostgreSQL database connection
+Authentication system
+Admin dashboard
+Ticket tracking status
+PDF invoice generation
+WhatsApp notifications
+Customer history management
+Search and filtering
+Email notifications
+Objective
 
-## Expanding the ESLint configuration
+The main objective of this project is to digitize the service request process for Kumar Electronics & Electricals and provide a smooth, responsive, and user-friendly ticket management system.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Developed By
+
+Anish Prajapati
+B.Tech CSE (2026)
+
+License
+
+This project is developed for educational and business purposes.
